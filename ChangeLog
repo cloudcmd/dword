@@ -1,3 +1,11 @@
+2026.12.10, v16.0.7
+
+fix:
+- 63efbc2 server: reject static asset requests outside the package directory
+
+feature:
+- 7652ca3 dword: eslint-plugin-putout v32.0.0
+
 2026.11.25, v16.0.6
 
 fix:
