@@ -16,11 +16,10 @@ modules/codemirror/bin
 modules/jshint
 modules/execon
 coverage
+test-results
+playwright-report
 
 !modules/pako/dist/paco.min.js
 !modules/jshint/dist
 !modules/jshint/package.json
 !modules/jshint/README.md
-
-test-results
-playwright-report

@@ -12,11 +12,11 @@ client
 modules/execon
 modules/jshint
 coverage
+e2e
+test-results
 
 !.jshintrc
 !client/codemirror
 !modules/jshint/dist
 !modules/jshint/package.json
 !modules/jshint/README.md
-e2e
-test-results
