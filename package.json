@@ -14,8 +14,8 @@
   "scripts": {
     "start": "madrun start",
     "start:dev": "madrun start:dev",
-    "lint": "madrun lint",
     "test:e2e": "madrun test:e2e",
+    "lint": "madrun lint",
     "test": "madrun test",
     "coverage": "madrun coverage",
     "fresh:lint": "madrun fresh:lint",
