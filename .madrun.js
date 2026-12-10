@@ -5,7 +5,7 @@ export default {
     'start:dev': async () => `NODE_ENV=development ${await run('start')}`,
     'test:e2e': () => 'playwright test',
     'lint': () => `putout .`,
-    'test': () => 'echo "no tests for now"',
+    'test': () => `tape 'server/**/*.spec.js'`,
     'coverage': () => 'echo "no coverage now"',
     'fresh:lint': () => run('lint', '--fresh'),
     'lint:fresh': () => run('lint', '--fresh'),

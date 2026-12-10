@@ -11,7 +11,7 @@ import editFn from './edit.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
-const DIR_ROOT = `${__dirname}/..`;
+const DIR_ROOT = path.normalize(`${__dirname}/..`);
 const isUndefined = (a) => typeof a === 'undefined';
 const optionsFn = currify(configFn);
 const restboxFn = currify(_restboxFn);
@@ -179,6 +179,11 @@ function _restafaryFn(root, req, res, next) {
 
 function staticFn(req, res) {
     const file = path.normalize(DIR_ROOT + req.url);
+    const sep = DIR_ROOT.endsWith(path.sep) ? '' : path.sep;
+    
+    if (file !== DIR_ROOT && !file.startsWith(DIR_ROOT + sep))
+        return res.sendStatus(404);
+    
     res.sendFile(file);
 }
 
