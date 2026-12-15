@@ -1,9 +1,7 @@
-import path, {dirname} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import path from 'node:path';
 import process from 'node:process';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
+const __dirname = import.meta.dirname;
 const dir = './codemirror';
 
 const {env} = process;

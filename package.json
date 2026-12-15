@@ -9,7 +9,7 @@
     "dword": "bin/dword.js"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24.24.0"
   },
   "scripts": {
     "start": "madrun start",
@@ -44,7 +44,6 @@
     "join-io": "^5.0.0",
     "readjson": "^2.0.1",
     "restafary": "^13.0.1",
-    "restbox": "^5.0.1",
     "socket-file": "^8.0.0",
     "socket.io": "^4.0.0",
     "try-to-catch": "^4.0.5"

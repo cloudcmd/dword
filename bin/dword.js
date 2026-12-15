@@ -1,8 +1,6 @@
 #!/usr/bin/env node
 
 import fs from 'node:fs';
-import {fileURLToPath} from 'node:url';
-import {dirname} from 'node:path';
 import process from 'node:process';
 import http from 'node:http';
 import express from 'express';
@@ -12,8 +10,7 @@ import info from '../package.json' with {
 };
 import {dword} from '../server/index.js';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
+const __dirname = import.meta.dirname;
 const [arg] = process.argv.slice(2);
 
 if (!arg)
