@@ -357,12 +357,12 @@ CodeMirror.defineMode("haxe", function(config, parserConfig) {
   function forspec1(type, value) {
     if (type == "variable") {
       register(value);
-      return cont(foreign, expression)
+      return cont(forin, expression)
     } else {
       return pass()
     }
   }
-  function foreign(_type, value) {
+  function forin(_type, value) {
     if (value == "in") return cont();
   }
   function functiondef(type, value) {
